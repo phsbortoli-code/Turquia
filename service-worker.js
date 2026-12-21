@@ -1,4 +1,4 @@
-const CACHE='guia-turquia-v2';
+const CACHE='guia-turquia-v3';
 const CORE=['./','./index.html','./manifest.json','./css/app.css','./js/app.js','./data/roteiro.json','./data/fontes.json','./data/validacoes_pendentes.json','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE);await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('guia-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));

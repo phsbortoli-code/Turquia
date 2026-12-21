@@ -1,0 +1,25 @@
+COMO ADICIONAR FOTOGRAFIAS AO GUIA
+
+1. Coloque as imagens nesta pasta (ex.: balat-01.jpg).
+2. Abra data/roteiro.json.
+3. Localize a atração pelo campo "id".
+4. Preencha o array "fotos" dessa atração neste formato:
+
+"fotos": [
+  {
+    "src": "images/balat-01.jpg",
+    "alt": "Rua histórica do bairro de Balat",
+    "credito": "Nome do fotógrafo",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://commons.wikimedia.org/..."
+  }
+]
+
+5. Salve o JSON e envie a pasta images e o roteiro.json atualizado ao GitHub.
+6. Faça Commit changes. O GitHub Pages atualizará o site.
+
+IMPORTANTE: não use imagens encontradas no Google sem verificar a licença.
+Prefira Wikimedia Commons e confira a licença e a atribuição de cada arquivo.
+Para uso offline, as imagens precisam estar dentro desta pasta e o service worker
+precisa fazer o cache dos arquivos; a versão atual armazena imagens locais
+quando são acessadas online, mas não baixa antecipadamente todas as imagens.
