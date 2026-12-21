@@ -1,0 +1,18 @@
+:root{--azul:#14284B;--areia:#EADFC8;--papel:#F7F1E3;--terra:#A9523A;--ouro:#B8975A;--tx:#1d2433}
+@media(prefers-color-scheme:dark){:root{--papel:#10192d;--areia:#1b2842;--tx:#ece4d2}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--papel);color:var(--tx);font:17px/1.55 "Iowan Old Style",Georgia,serif;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:5;background:var(--azul);color:#F3E9D2;padding:calc(env(safe-area-inset-top) + 10px) 16px 12px;display:flex;gap:8px;align-items:center}
+header h1{font-size:20px;margin:0;font-weight:600}#back{background:none;border:0;color:var(--ouro);font-size:34px;min-width:44px;min-height:44px}
+main{padding:16px 16px calc(96px + env(safe-area-inset-bottom))}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--azul);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;min-height:52px;background:none;border:0;color:#d9cdb0;font:600 13px -apple-system,system-ui,sans-serif}nav button.on{color:var(--ouro)}
+h2{font-size:26px;margin:.2em 0}.sub{color:var(--terra);font:600 14px -apple-system,sans-serif}
+.item{display:block;width:100%;text-align:left;background:var(--areia);border:0;border-left:4px solid var(--ouro);border-radius:6px;padding:14px;margin:10px 0;min-height:56px;color:inherit;font:inherit}
+.item small{display:block;color:var(--terra);font:13px -apple-system,sans-serif}.opt{border-left-color:var(--terra)}
+.bar{height:8px;background:var(--areia);border-radius:4px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--ouro)}
+.seg{display:flex;gap:6px;margin:12px 0}.seg button,.btn{flex:1;min-height:48px;border:1px solid var(--azul);background:none;color:inherit;border-radius:8px;font:600 15px -apple-system,sans-serif;padding:0 10px}
+.seg button.on,.btn.pri{background:var(--azul);color:#F3E9D2}
+details{border-top:1px solid var(--ouro);padding:10px 0}summary{font-weight:700;min-height:44px;display:flex;align-items:center}
+textarea,input[type=search]{width:100%;min-height:110px;font:17px/1.4 inherit;padding:10px;border-radius:8px;border:1px solid var(--ouro);background:var(--papel);color:inherit}
+input[type=search]{min-height:48px}.warn{background:#f0d9cf;color:#5a2414;padding:10px;border-radius:6px;font:14px -apple-system,sans-serif}
+a{color:var(--terra)}

@@ -1,0 +1,102 @@
+{
+  "UNESCO_CAPP": {
+    "titulo": "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+    "url": "https://whc.unesco.org/en/list/357"
+  },
+  "UNESCO_EPH": {
+    "titulo": "UNESCO – Ephesus",
+    "url": "https://whc.unesco.org/en/list/1018"
+  },
+  "UNESCO_PAM": {
+    "titulo": "UNESCO – Hierapolis-Pamukkale",
+    "url": "https://whc.unesco.org/en/list/485"
+  },
+  "UNESCO_IST": {
+    "titulo": "UNESCO – Historic Areas of Istanbul",
+    "url": "https://whc.unesco.org/en/list/356"
+  },
+  "GOTUR_BURSA": {
+    "titulo": "GoTürkiye – Ottoman Wonders",
+    "url": "https://goturkiye.com/culturaljourneys/ottoman-wonders"
+  },
+  "GOTUR_BAZAR": {
+    "titulo": "GoTürkiye – Grand Bazaar",
+    "url": "https://goturkiye.com/istanbul/grand-bazaar"
+  },
+  "GOTUR_TOPKAPI": {
+    "titulo": "GoTürkiye – Topkapı Palace",
+    "url": "https://goturkiye.com/istanbul/topkapi-palace"
+  },
+  "GOTUR_BLUE": {
+    "titulo": "GoTürkiye – Blue Mosque",
+    "url": "https://goturkiye.com/istanbul/blue-mosque"
+  },
+  "GOTUR_IST": {
+    "titulo": "GoTürkiye – İstiklal Caddesi",
+    "url": "https://goturkiye.com/istanbul/istiklal-caddesi-grande-rue-de-pera"
+  },
+  "GOTUR_GOLDEN": {
+    "titulo": "GoTürkiye – Byzantium Along the Golden Horn",
+    "url": "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+  },
+  "GOTUR_COSMO": {
+    "titulo": "GoTürkiye – Cosmopolitan Istanbul",
+    "url": "https://goturkiye.com/faith/cosmopolitan-istanbul"
+  },
+  "GOTUR_BALLOON": {
+    "titulo": "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+    "url": "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+  },
+  "GOTUR_MOSQUES": {
+    "titulo": "GoTürkiye – Imperial Ottoman Mosques",
+    "url": "https://goturkiye.com/faith/imperial-ottoman-mosques"
+  },
+  "KTB_EPH": {
+    "titulo": "Ministry of Culture and Tourism – Ephesus",
+    "url": "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+  },
+  "MUZE_PAM": {
+    "titulo": "Turkish Museums – Hierapolis/Pamukkale visitor information",
+    "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+  },
+  "MUZE_GALATA": {
+    "titulo": "Turkish Museums – Galata Tower Museum",
+    "url": "https://muze.gov.tr/muze-detay?distId=MRK&sectionId=GLT04&lang=en"
+  },
+  "MUZE_MEv": {
+    "titulo": "Galata Mevlevi House Museum",
+    "url": "https://muze.gen.tr/muze-detay/galatamevlevi"
+  },
+  "MILLI_DOL": {
+    "titulo": "National Palaces – Dolmabahçe Palace",
+    "url": "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en"
+  },
+  "ANIT_HOURS": {
+    "titulo": "Anıtkabir – Official visiting hours",
+    "url": "https://www.anitkabir.tsk.tr/20_ingilizce/06_hizmetlerimiz/ziyaret_saatleri.html"
+  },
+  "CHIOS_MAST": {
+    "titulo": "Chios Travel Guide – Mastiha Villages",
+    "url": "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+  },
+  "CHIOS_ARM": {
+    "titulo": "Chios Travel Guide – Armolia",
+    "url": "https://www.chios.gr/en/armolia"
+  },
+  "CHIOS_MAVRA": {
+    "titulo": "Discover Greece – Chios",
+    "url": "https://www.discovergreece.com/north-aegean-islands/chios"
+  },
+  "CHIOS_MESTA": {
+    "titulo": "Discover Greece – Medieval villages of Chios",
+    "url": "https://www.discovergreece.com/experiences/medieval-village-hopping-chios"
+  },
+  "CHIOS_MASTIC": {
+    "titulo": "Discover Greece – Mastic traditions of Chios",
+    "url": "https://www.discovergreece.com/experiences/exploring-mastic-traditions-chios"
+  },
+  "ARM_CATH": {
+    "titulo": "Armenian Catholic Archdiocese of Istanbul – church directory",
+    "url": "https://www.armcatistanbul.org/en/iletisim.php"
+  }
+}

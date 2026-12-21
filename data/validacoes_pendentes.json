@@ -1,0 +1,350 @@
+[
+  {
+    "id": "d2-1",
+    "atracao": "Bairro de Fener",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-2",
+    "atracao": "Bairro de Balat",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-3",
+    "atracao": "Mesquita Zeyrek",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-4",
+    "atracao": "Santa Sofia",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-5",
+    "atracao": "Palácio de Topkapi",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-6",
+    "atracao": "Harém do Palácio de Topkapi",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-7",
+    "atracao": "Mesquita Azul",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-8",
+    "atracao": "Hipódromo Romano de Constantinopla",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d2-9",
+    "atracao": "Grande Bazar",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d3-10",
+    "atracao": "Mausoléu de Atatürk",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d3-11",
+    "atracao": "Lago Salgado",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-12",
+    "atracao": "Passeio de balão",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-13",
+    "atracao": "Museu a Céu Aberto de Göreme",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-14",
+    "atracao": "Vale de Avcilar",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-15",
+    "atracao": "Vale de Güvercinlik",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-16",
+    "atracao": "Vale e Fortaleza de Uchisar",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-17",
+    "atracao": "Cidade subterrânea da Capadócia",
+    "pendencia": "Kaymaklı e Derinkuyu são possibilidades; o roteiro não especifica qual.",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-18",
+    "atracao": "Oficinas de ônix e turquesa",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-19",
+    "atracao": "Oficina de cerâmica",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d4-20",
+    "atracao": "Espetáculo de danças típicas",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d5-21",
+    "atracao": "Caravanserai da Rota da Seda",
+    "pendencia": "Akhan e Çardak Han são candidatos; não confirmado.",
+    "status": "pendente"
+  },
+  {
+    "id": "d5-22",
+    "atracao": "Travertinos de Pamukkale",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d5-23",
+    "atracao": "Piscinas naturais e termais",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d5-24",
+    "atracao": "Cidade antiga de Hierápolis",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d5-25",
+    "atracao": "Teatro de Hierápolis",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d5-26",
+    "atracao": "Necrópole de Hierápolis",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d6-27",
+    "atracao": "Cidade antiga de Éfeso",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d6-28",
+    "atracao": "Templo de Adriano",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d6-29",
+    "atracao": "Biblioteca de Celso",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d6-30",
+    "atracao": "Grande Teatro de Éfeso",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d6-31",
+    "atracao": "Ágora",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d6-32",
+    "atracao": "Casa da Virgem Maria",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-33",
+    "atracao": "Vila de Mastic",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-34",
+    "atracao": "Região de Kambos",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-35",
+    "atracao": "Vila de Armolia",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-36",
+    "atracao": "Vila medieval de Mesta",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-37",
+    "atracao": "Igreja Megalos Taksiarhis",
+    "pendencia": "Correspondência provável: igreja dos Taxiarchis em Mesta. Aguardando confirmação.",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-38",
+    "atracao": "Vila de Pyrgi",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-39",
+    "atracao": "Igreja dos Santos Apóstolos (Agioi Apostoli)",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d7-40",
+    "atracao": "Praia Mavra Volia",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d8-41",
+    "atracao": "Cidade de Bursa",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d8-42",
+    "atracao": "Grande Mesquita de Bursa",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d8-43",
+    "atracao": "Mesquita Verde",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d8-44",
+    "atracao": "Túmulo Verde",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-45",
+    "atracao": "Bazar Egípcio",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-46",
+    "atracao": "Estreito do Bósforo",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-47",
+    "atracao": "Palácio Dolmabahçe",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-48",
+    "atracao": "Palácio Çırağan",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-49",
+    "atracao": "Fortaleza Rumeli Hisarı",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-50",
+    "atracao": "Praça Taksim",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-51",
+    "atracao": "Monumento à República",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-52",
+    "atracao": "Rua Istiklal",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-53",
+    "atracao": "Igreja Católica Armênia",
+    "pendencia": "Identificação específica pendente; nenhuma igreja foi escolhida.",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-54",
+    "atracao": "Igreja Ortodoxa Grega",
+    "pendencia": "Identificação específica pendente; nenhuma igreja foi escolhida.",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-55",
+    "atracao": "Passagem das Flores",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-56",
+    "atracao": "Mercado de Peixe",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-57",
+    "atracao": "Escola dos Dervixes",
+    "pendencia": "Galata Mevlevihanesi é candidata provável; sem confirmação.",
+    "status": "pendente"
+  },
+  {
+    "id": "d9-58",
+    "atracao": "Torre de Galata",
+    "pendencia": "Coordenada exata ainda não validada",
+    "status": "pendente"
+  }
+]

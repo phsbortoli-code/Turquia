@@ -1,0 +1,1939 @@
+{
+  "versao": 1,
+  "dias": {
+    "1": {
+      "nome": "Istambul",
+      "nota": "Dia sem passeio turístico programado."
+    },
+    "2": {
+      "nome": "Istambul",
+      "nota": "Fener, Balat e Zeyrek incluídos; Sultanahmet e Grande Bazar opcionais."
+    },
+    "3": {
+      "nome": "Ancara e Capadócia",
+      "nota": "Deslocamentos terrestres."
+    },
+    "4": {
+      "nome": "Capadócia",
+      "nota": "Vales, cidade subterrânea e oficinas."
+    },
+    "5": {
+      "nome": "Pamukkale",
+      "nota": "Travertinos e Hierápolis."
+    },
+    "6": {
+      "nome": "Éfeso e Kusadasi",
+      "nota": "Cidade antiga de Éfeso e Casa da Virgem Maria."
+    },
+    "7": {
+      "nome": "Izmir / Kusadasi",
+      "nota": "Excursão opcional a Quios (mín. 4 participantes; não opera de nov. a mar.; pode ser trocada por Samos)."
+    },
+    "8": {
+      "nome": "Bursa e Istambul",
+      "nota": "Mesquitas e túmulos otomanos primitivos."
+    },
+    "9": {
+      "nome": "Istambul",
+      "nota": "Dia livre ou excursão opcional pelo Bósforo. Nem toda atração tem visita interna incluída."
+    },
+    "10": {
+      "nome": "Istambul",
+      "nota": "Dia sem passeio turístico programado."
+    }
+  },
+  "atracoes": [
+    {
+      "id": "d2-1",
+      "dia": 2,
+      "nome": "Bairro de Fener",
+      "original": "Fener",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Fener é um bairro histórico do Corno de Ouro associado à comunidade grega ortodoxa de Constantinopla e à presença do Patriarcado Ecumênico. A paisagem atual reúne edifícios religiosos, escolas comunitárias, casas de madeira e construções de diferentes fases do período otomano e republicano. A história do bairro deve ser lida no contexto das comunidades não muçulmanas, das reformas otomanas do século XIX, das mudanças populacionais do século XX e da preservação patrimonial contemporânea.",
+        "contexto": "Bairro multi-religioso; patrimônio urbano; comunidades gregas ortodoxas; Corno de Ouro.",
+        "observar": "Observe o relevo em encosta, as ruas estreitas, as fachadas de madeira, as instituições comunitárias e a relação do bairro com o Corno de Ouro. O edifício do antigo Liceu Grego de Fener é um marco visual, mas não se deve confundir o bairro inteiro com uma única atração.",
+        "refs": [
+          [
+            "GoTürkiye – Byzantium Along the Golden Horn",
+            "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+          ],
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Fener%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-2",
+      "dia": 2,
+      "nome": "Bairro de Balat",
+      "original": "Balat",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Balat é um bairro histórico da margem do Corno de Ouro cuja formação foi marcada por comunidades judaicas, gregas ortodoxas, armênias e muçulmanas. Suas ruas preservam vestígios de um tecido urbano residencial e comercial que mudou intensamente com migrações, incêndios, transformações econômicas e projetos de restauração. O nome é frequentemente relacionado ao grego Palation, mas a etimologia deve ser tratada como hipótese tradicional, não como fato documental definitivo.",
+        "contexto": "Diversidade religiosa e linguística; vida de bairro; transformação urbana; conservação e gentrificação.",
+        "observar": "Observe casas estreitas e altas, balcões salientes, lojas de bairro, edifícios religiosos e a variação de materiais e estilos. As fachadas coloridas hoje famosas nas redes sociais são apenas uma camada recente de uma história urbana muito mais complexa.",
+        "refs": [
+          [
+            "GoTürkiye – Byzantium Along the Golden Horn",
+            "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+          ],
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Balat%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-3",
+      "dia": 2,
+      "nome": "Mesquita Zeyrek",
+      "original": "Molla Zeyrek Camii",
+      "cidade": "Istambul",
+      "tipo": "Mesquita",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Mesquita Zeyrek ocupa o antigo Mosteiro de Cristo Pantocrator, um grande complexo monástico bizantino fundado no século XII sob João II Comneno e a imperatriz Irene da Hungria. O conjunto articulava igrejas, espaços monásticos e funções funerárias imperiais. Depois de 1453, foi convertido em mesquita, mantendo partes substanciais da arquitetura bizantina. É um testemunho material da continuidade e adaptação dos edifícios religiosos em Istambul.",
+        "contexto": "Arquitetura bizantina; conversão/adaptação otomana; patrimônio UNESCO; mosaicos e pavimentos históricos quando acessíveis.",
+        "observar": "Observe a composição de igrejas contíguas, a alvenaria alternada de tijolos e pedra, os volumes de cúpulas e a adaptação do espaço litúrgico cristão ao uso islâmico. Se áreas internas estiverem acessíveis, repare nos elementos bizantinos preservados e nos acréscimos otomanos; o acesso pode variar por restauração e oração.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ],
+          [
+            "GoTürkiye – Byzantium Along the Golden Horn",
+            "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Molla%20Zeyrek%20Camii%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-4",
+      "dia": 2,
+      "nome": "Santa Sofia",
+      "original": "Ayasofya",
+      "cidade": "Istambul",
+      "tipo": "Mesquita",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A atual Santa Sofia é a terceira grande igreja construída no local e foi inaugurada em 537, no reinado de Justiniano I. Sua cúpula revolucionou a arquitetura tardo-antiga e o edifício tornou-se o principal templo da cristandade imperial bizantina. Após a conquista otomana de 1453, foi convertida em mesquita, recebeu minaretes e outros elementos islâmicos; em 1935 funcionou como museu e em 2020 voltou a ser mesquita. O edifício reúne camadas cristãs e islâmicas, sem que uma apague a outra.",
+        "contexto": "Justiniano; arquitetura de cúpula; mosaicos; conversão em 1453; uso religioso atual.",
+        "observar": "Observe a escala da cúpula, os pendentes, os mosaicos bizantinos, os medalhões caligráficos, o mihrab deslocado em relação ao eixo original e os minaretes de diferentes fases. A circulação turística, os espaços de oração e as regras de vestimenta/acesso podem mudar; confirmar no canal oficial próximo à viagem.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ],
+          [
+            "GoTürkiye – Byzantium Along the Golden Horn",
+            "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Ayasofya%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-5",
+      "dia": 2,
+      "nome": "Palácio de Topkapi",
+      "original": "Topkapı Sarayı",
+      "cidade": "Istambul",
+      "tipo": "Palácio",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Topkapı foi iniciado após a conquista otomana de Constantinopla por Mehmed II, a partir da década de 1460, e tornou-se residência dinástica e centro de governo por séculos. Diferentemente de um palácio europeu monobloco, organiza-se em pátios, pavilhões, jardins e setores com acesso progressivamente restrito. Ali funcionavam a administração imperial, audiências, tesouro, cozinha, espaços cerimoniais e a residência da família do sultão. No século XIX, a corte passou a privilegiar palácios junto ao Bósforo.",
+        "contexto": "Mehmed II; administração imperial; protocolo da corte; quatro séculos de adaptações; museu republicano.",
+        "observar": "Leia os pátios como níveis de hierarquia: portões, áreas administrativas, espaços cerimoniais e aposentos privados. Observe azulejos, caligrafia, fontes, cozinhas, tesouro e vistas estratégicas do Bósforo e do Corno de Ouro. A visita ao Harém costuma exigir ingresso/controle específico.",
+        "refs": [
+          [
+            "GoTürkiye – Topkapı Palace",
+            "https://goturkiye.com/istanbul/topkapi-palace"
+          ],
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Topkap%C4%B1%20Saray%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-6",
+      "dia": 2,
+      "nome": "Harém do Palácio de Topkapi",
+      "original": "Topkapı Sarayı Harem Dairesi",
+      "cidade": "Istambul",
+      "tipo": "Palácio",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Harém era o setor residencial privado da dinastia otomana, não simplesmente um espaço de concubinas. Abrigava a mãe do sultão (Valide Sultan), esposas, filhos, parentes e servidores, com hierarquias, educação, regras de acesso e funções políticas. Sua organização refletia a estrutura da casa imperial e a proximidade com a sucessão dinástica. A influência de mulheres da família real variou ao longo do tempo e deve ser compreendida dentro das instituições da corte.",
+        "contexto": "Valide Sultan; educação e serviço palaciano; sucessão; vida privada e política dinástica.",
+        "observar": "Observe a sequência de pátios e aposentos, os azulejos, fontes, corredores, salas de recepção e a organização hierárquica dos ambientes. Evite leituras sensacionalistas: o Harém era uma instituição doméstica e política complexa, não um cenário de fantasia orientalista.",
+        "refs": [
+          [
+            "GoTürkiye – Topkapı Palace",
+            "https://goturkiye.com/istanbul/topkapi-palace"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Topkap%C4%B1%20Saray%C4%B1%20Harem%20Dairesi%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-7",
+      "dia": 2,
+      "nome": "Mesquita Azul",
+      "original": "Sultanahmet Camii",
+      "cidade": "Istambul",
+      "tipo": "Mesquita",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Mesquita Azul, ou Sultanahmet Camii, foi encomendada pelo sultão Ahmed I e construída entre 1609 e 1616, com projeto associado a Sedefkâr Mehmed Ağa. Sua composição de cúpula central, semicúpulas e seis minaretes marca o horizonte de Istambul. O apelido ocidental deriva dos azulejos de İznik em tons de azul que decoram partes do interior. Continua sendo mesquita ativa, portanto o espaço é simultaneamente monumento e local de culto.",
+        "contexto": "Ahmed I; arquitetura otomana clássica tardia; azulejaria de İznik; mesquita ativa.",
+        "observar": "Observe a hierarquia de cúpulas, os seis minaretes, a luz filtrada pelos vitrais, os azulejos de İznik, a caligrafia, o mihrab, o minbar e o pátio de ablução. Durante as orações, áreas podem ficar temporariamente indisponíveis; roupas respeitosas e retirada dos sapatos são exigidas nas áreas de oração.",
+        "refs": [
+          [
+            "GoTürkiye – Blue Mosque",
+            "https://goturkiye.com/istanbul/blue-mosque"
+          ],
+          [
+            "GoTürkiye – Imperial Ottoman Mosques",
+            "https://goturkiye.com/faith/imperial-ottoman-mosques"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Sultanahmet%20Camii%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-8",
+      "dia": 2,
+      "nome": "Hipódromo Romano de Constantinopla",
+      "original": "Sultanahmet Meydanı / Atmeydanı",
+      "cidade": "Istambul",
+      "tipo": "Ruína arqueológica",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Hipódromo de Constantinopla foi o grande espaço público de espetáculos e cerimônias da capital romana oriental. Sua forma monumental foi desenvolvida sob Constantino e sucessores, com pista alongada, arquibancadas e espinha central (spina) decorada com monumentos trazidos de diferentes partes do império. Corridas de bigas eram entretenimento, mas também ocasião de manifestação política e disputa entre facções. O espaço sobrevive hoje como Praça Sultanahmet, com poucos monumentos originais preservados in situ.",
+        "contexto": "Constantinopla; corridas de bigas; facções; cerimônias imperiais; monumentos reutilizados.",
+        "observar": "Identifique o Obelisco de Teodósio, a Coluna Serpentina e o Obelisco Murado. Imagine a antiga pista e as arquibancadas, hoje desaparecidas, e perceba como a praça atual mantém o eixo do antigo hipódromo.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ],
+          [
+            "GoTürkiye – Byzantium Along the Golden Horn",
+            "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Sultanahmet%20Meydan%C4%B1%20/%20Atmeydan%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d2-9",
+      "dia": 2,
+      "nome": "Grande Bazar",
+      "original": "Kapalıçarşı",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Grande Bazar desenvolveu-se a partir de estruturas comerciais cobertas do século XV, associadas ao programa econômico de Mehmed II após a conquista. Ao longo dos séculos, expandiu-se por ruas, hans (caravançarais urbanos), bedestens e oficinas. Era parte de uma rede comercial que conectava produtores, artesãos, mercadores e rotas internacionais. O mercado atual combina comércio tradicional, turismo e serviços, preservando a lógica de ruas especializadas e espaços cobertos.",
+        "contexto": "Mehmed II; bedesten; hans; guildas e comércio; mercado vivo.",
+        "observar": "Observe os portões, abóbadas, cruzamentos, antigos bedestens e a organização por tipos de mercadoria. Negociação é parte da cultura comercial, mas preços e autenticidade variam. O funcionamento pode ser alterado em feriados; o roteiro original registra fechamento aos domingos e feriados religiosos, devendo ser confirmado na data.",
+        "refs": [
+          [
+            "GoTürkiye – Grand Bazaar",
+            "https://goturkiye.com/istanbul/grand-bazaar"
+          ],
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d3-10",
+      "dia": 3,
+      "nome": "Mausoléu de Atatürk",
+      "original": "Anıtkabir",
+      "cidade": "Ancara",
+      "tipo": "Monumento",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Anıtkabir é o mausoléu monumental de Mustafa Kemal Atatürk, fundador da República da Turquia, falecido em 1938. O projeto vencedor de Emin Onat e Orhan Arda foi construído entre 1944 e 1953, combinando monumentalidade clássica, referências da arquitetura da Anatólia e linguagem cívica republicana. O complexo inclui a Via dos Leões, praça cerimonial, mausoléu e museu dedicado à Guerra de Independência e à vida de Atatürk.",
+        "contexto": "República turca; Guerra de Independência; memória cívica; arquitetura monumental do século XX.",
+        "observar": "Observe o eixo processional, a escala da praça, as esculturas de leões, os relevos e a sobriedade do salão funerário. Trata-se de memorial nacional e espaço cerimonial; mantenha postura respeitosa e consulte regras de segurança e horários oficiais.",
+        "refs": [
+          [
+            "Anıtkabir – Official visiting hours",
+            "https://www.anitkabir.tsk.tr/20_ingilizce/06_hizmetlerimiz/ziyaret_saatleri.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=An%C4%B1tkabir%20Ancara&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d3-11",
+      "dia": 3,
+      "nome": "Lago Salgado",
+      "original": "Tuz Gölü",
+      "cidade": "Região de Ancara/Capadócia",
+      "tipo": "Paisagem natural",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Tuz Gölü é um grande lago salino de uma bacia endorreica do planalto da Anatólia Central. A evaporação intensa, o clima continental seco e a baixa drenagem favorecem a concentração de sais e a formação sazonal de crostas brancas. A profundidade e a extensão de água variam muito ao longo do ano, de modo que a paisagem vista pelo visitante depende da estação e das condições hidrológicas.",
+        "contexto": "Geologia de bacia endorreica; evaporação; salinas; sazonalidade; ecologia de áreas úmidas.",
+        "observar": "Observe a transição entre água rasa, salinas e crostas cristalinas, sem caminhar em áreas frágeis ou restritas. A cor rosa pode ocorrer por microrganismos halófilos em determinadas condições, mas não é garantida. Evite recolher sal ou perturbar a fauna, incluindo aves migratórias.",
+        "refs": [],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Tuz%20G%C3%B6l%C3%BC%20Regi%C3%A3o%20de%20Ancara/Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-12",
+      "dia": 4,
+      "nome": "Passeio de balão",
+      "original": "—",
+      "cidade": "Capadócia",
+      "tipo": "Paisagem natural",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O voo de balão na Capadócia é uma atividade contemporânea que permite observar do ar a paisagem vulcânica esculpida por erosão. A região combina depósitos de cinzas e tufos de antigos vulcões, especialmente Erciyes e Hasan Dağı, com formas como chaminés de fada, ravinas e vales. O voo depende de autorização aeronáutica e meteorologia; cancelamentos por vento são uma medida de segurança, não uma falha da operação.",
+        "contexto": "Paisagem vulcânica; erosão; aviação turística regulamentada; meteorologia e segurança.",
+        "observar": "Observe a escala dos vales, as camadas de tufo e os cones erosivos. Não existe garantia de voo nem de nascer do sol com céu limpo. Verifique operador licenciado, seguro, regras de peso/idade e política de reembolso; nunca trate a atividade como obrigatória.",
+        "refs": [
+          [
+            "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+            "https://whc.unesco.org/en/list/357"
+          ],
+          [
+            "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+            "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%E2%80%94%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-13",
+      "dia": 4,
+      "nome": "Museu a Céu Aberto de Göreme",
+      "original": "Göreme Açık Hava Müzesi",
+      "cidade": "Capadócia",
+      "tipo": "Igreja",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Museu a Céu Aberto de Göreme reúne igrejas, capelas, refeitórios e espaços monásticos escavados no tufo vulcânico, usados sobretudo entre os séculos X e XIII. A região tornou-se importante para comunidades cristãs e monásticas da Capadócia. Os interiores preservam pinturas murais com cenas bíblicas, ciclos cristológicos, santos e símbolos, oferecendo testemunho excepcional da arte bizantina pós-iconoclasta.",
+        "contexto": "Cristianismo bizantino; monasticismo; afrescos; arquitetura escavada; UNESCO.",
+        "observar": "Observe a técnica de escavação, a arquitetura rupestre, os bancos e mesas esculpidos, as absides e os afrescos. Em igrejas como Karanlık, a conservação da pintura é particularmente importante; fotografia pode ser restrita e não se deve tocar nas superfícies.",
+        "refs": [
+          [
+            "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+            "https://whc.unesco.org/en/list/357"
+          ],
+          [
+            "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+            "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=G%C3%B6reme%20A%C3%A7%C4%B1k%20Hava%20M%C3%BCzesi%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-14",
+      "dia": 4,
+      "nome": "Vale de Avcilar",
+      "original": "Avcılar Vadisi",
+      "cidade": "Capadócia",
+      "tipo": "Paisagem natural",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Avcılar Vadisi é uma área de vale e mirantes da paisagem de Göreme, conhecida por formações de tufo e cones erosivos. O nome Avcılar aparece em roteiros locais e pode designar trechos e pontos de observação diferentes, não necessariamente um perímetro turístico único. A ficha deve ser vinculada ao ponto exato do itinerário/operador antes de fixar coordenadas ou trilhas.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe as camadas vulcânicas, a erosão diferencial, as chaminés de fada e o contraste entre rocha natural e cavidades escavadas. Use trilhas sinalizadas, respeite propriedades e não entre em cavidades sem autorização.",
+        "refs": [
+          [
+            "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+            "https://whc.unesco.org/en/list/357"
+          ],
+          [
+            "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+            "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Avc%C4%B1lar%20Vadisi%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-15",
+      "dia": 4,
+      "nome": "Vale de Güvercinlik",
+      "original": "Güvercinlik Vadisi",
+      "cidade": "Capadócia",
+      "tipo": "Paisagem natural",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Güvercinlik Vadisi, o Vale dos Pombos, liga áreas próximas a Uçhisar e Göreme. Pombais foram escavados nas paredes rochosas para recolher excremento usado como fertilizante nas pequenas áreas agrícolas e vinhedos. Os nichos também revelam a adaptação da vida rural à geologia local. O vale integra o patrimônio paisagístico e cultural da Capadócia.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Procure pequenos nichos quadrados e fachadas de pombais, trilhas, ravinas e vistas de Uçhisar. A presença de pombais não é apenas decorativa: revela técnicas agrícolas e manejo tradicional do território.",
+        "refs": [
+          [
+            "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+            "https://whc.unesco.org/en/list/357"
+          ],
+          [
+            "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+            "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=G%C3%BCvercinlik%20Vadisi%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-16",
+      "dia": 4,
+      "nome": "Vale e Fortaleza de Uchisar",
+      "original": "Uçhisar Kalesi",
+      "cidade": "Capadócia",
+      "tipo": "Paisagem natural",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Uçhisar é uma cidadela natural escavada em um grande afloramento de tufo vulcânico, ocupada e adaptada ao longo de muitos séculos. Suas câmaras, túneis e pontos de observação formavam um sistema de abrigo e vigilância sobre os vales. A posição elevada permitia comunicação visual com outros pontos da Capadócia. A rocha foi intensamente reutilizada, mas erosão e colapsos exigem controle de acesso.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a silhueta perfurada, os compartimentos escavados, as aberturas de ventilação e a vista panorâmica do planalto. Não entre em túneis fechados ou áreas interditadas; a fortaleza não é um castelo construído em alvenaria, mas uma formação rochosa trabalhada.",
+        "refs": [
+          [
+            "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+            "https://whc.unesco.org/en/list/357"
+          ],
+          [
+            "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+            "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=U%C3%A7hisar%20Kalesi%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-17",
+      "dia": 4,
+      "nome": "Cidade subterrânea da Capadócia",
+      "original": "?",
+      "cidade": "Capadócia",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": "Kaymaklı e Derinkuyu são possibilidades; o roteiro não especifica qual.",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Capadócia possui várias cidades subterrâneas, entre elas Kaymaklı e Derinkuyu, escavadas e ampliadas em diferentes períodos. Funcionavam como refúgios temporários, áreas de armazenamento e espaços comunitários, com ventilação, poços, portas de pedra e passagens estreitas. A associação exclusiva dessas estruturas a uma única invasão ou povo é simplificadora: foram usadas e modificadas por comunidades sucessivas ao longo da Antiguidade tardia e da época bizantina.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "A identificação da cidade incluída no pacote turístico permanece pendente: Kaymaklı e Derinkuyu são candidatas, não equivalentes. Não atribuir coordenadas, profundidade, horário ou percurso até o operador confirmar qual será visitada. Em qualquer uma, escadas estreitas e baixa ventilação podem ser desconfortáveis para pessoas com claustrofobia ou mobilidade reduzida.",
+        "refs": [
+          [
+            "UNESCO – Göreme National Park and the Rock Sites of Cappadocia",
+            "https://whc.unesco.org/en/list/357"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%3F%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-18",
+      "dia": 4,
+      "nome": "Oficinas de ônix e turquesa",
+      "original": "—",
+      "cidade": "Capadócia",
+      "tipo": "Oficina artesanal",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A oficina de ônix e turquesa representa uma atividade comercial e artesanal contemporânea da Capadócia, não uma atração arqueológica única. O ônix é uma variedade de calcita bandada trabalhada em objetos decorativos; a turquesa é uma gema de composição e origem distintas, comercializada em joalheria. A visita costuma demonstrar corte, polimento e montagem, mas a procedência e autenticidade das pedras precisam ser verificadas com o vendedor.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe ferramentas de lapidação, etapas de polimento, diferenças entre pedras naturais, materiais reconstituídos e imitações. Peça identificação mineralógica, origem, certificado e política de devolução antes de comprar. O endereço da oficina depende do fornecedor do circuito e não pode ser presumido.",
+        "refs": [],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%E2%80%94%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-19",
+      "dia": 4,
+      "nome": "Oficina de cerâmica",
+      "original": "—",
+      "cidade": "Capadócia",
+      "tipo": "Oficina artesanal",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A cerâmica de Avanos e da Capadócia está ligada à argila do vale do Kızılırmak (Rio Vermelho), que favoreceu a produção de recipientes e objetos utilitários desde a Antiguidade. Oficinas atuais mantêm técnicas de torno, modelagem, secagem, esmaltação e queima, combinando tradição regional e mercado turístico. A demonstração é uma oportunidade para entender o trabalho manual, mas cada oficina possui repertório e qualidade próprios.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe o torno, a preparação da argila, a centralização, a abertura e subida das paredes do vaso, além de esmaltes e forno. A tradição cerâmica regional é antiga, mas não se deve atribuir automaticamente a uma peça moderna uma data ou técnica hitita sem comprovação.",
+        "refs": [
+          [
+            "GoTürkiye – The Depths of the Earth and the Colors of the Sky",
+            "https://goturkiye.com/culturaljourneys/the-depths-of-the-earth-and-the-colors-of-the-sky"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%E2%80%94%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d4-20",
+      "dia": 4,
+      "nome": "Espetáculo de danças típicas",
+      "original": "—",
+      "cidade": "Capadócia",
+      "tipo": "Espetáculo",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O espetáculo de danças típicas é uma apresentação cultural contemporânea que reúne danças regionais e, por vezes, música e trajes de diferentes partes da Anatólia. Não corresponde a uma única tradição homogênea: repertórios, coreografias e instrumentos variam por região e grupo artístico. A apresentação turística deve ser entendida como interpretação de tradições, não como reprodução integral de uma cerimônia comunitária.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe ritmos, instrumentos, formação em roda ou linha, trajes e diferenças regionais explicadas pelo grupo. O local, duração, repertório e eventual participação do público dependem do espetáculo contratado; não fixar endereço sem confirmação.",
+        "refs": [],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%E2%80%94%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d5-21",
+      "dia": 5,
+      "nome": "Caravanserai da Rota da Seda",
+      "original": "?",
+      "cidade": "Região de Denizli",
+      "tipo": "Caravanserai",
+      "opcional": false,
+      "pendente": "Akhan e Çardak Han são candidatos; não confirmado.",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Caravançarais eram hospedarias fortificadas construídas ao longo das rotas comerciais da Anatólia seljúcida, oferecendo abrigo, água, armazenamento e proteção a viajantes, mercadores e animais. Na região de Denizli, Akhan e Çardak Han são possibilidades citadas em roteiros, mas o itinerário não identifica qual edifício será visitado. Não atribuir a ficha de um deles ao outro: confirmar nome e localização com a operadora.",
+        "contexto": "Sultanato Seljúcida de Rum; rotas comerciais; arquitetura de hospedagem; patronato estatal.",
+        "observar": "Observe o portal monumental, pátio, salas cobertas, estábulos e organização defensiva. O caravanserai não era apenas hotel: integrava infraestrutura pública de circulação e comércio. Até confirmar o monumento, coordenadas e cronologia específicas devem permanecer pendentes.",
+        "refs": [],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%3F%20Regi%C3%A3o%20de%20Denizli&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d5-22",
+      "dia": 5,
+      "nome": "Travertinos de Pamukkale",
+      "original": "Pamukkale Travertenleri",
+      "cidade": "Pamukkale",
+      "tipo": "Paisagem natural",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Pamukkale significa 'castelo de algodão' e descreve as cascatas brancas de travertino formadas por águas termais ricas em carbonato de cálcio. Ao emergir e perder dióxido de carbono, a água precipita calcita e constrói terraços, represas e piscinas rasas. O sistema geológico é dinâmico e sensível à vazão, ao manejo da água e à pressão turística. A paisagem integra, com Hierápolis, um sítio misto inscrito pela UNESCO.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe as bordas de travertino, depósitos recentes, canais de água e variações de cor e umidade. O acesso a setores pode ser controlado para proteger a formação; caminhe apenas onde for permitido e siga instruções sobre calçados e áreas de banho.",
+        "refs": [
+          [
+            "UNESCO – Hierapolis-Pamukkale",
+            "https://whc.unesco.org/en/list/485"
+          ],
+          [
+            "Turkish Museums – Hierapolis/Pamukkale visitor information",
+            "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Pamukkale%20Travertenleri%20Pamukkale&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d5-23",
+      "dia": 5,
+      "nome": "Piscinas naturais e termais",
+      "original": "—",
+      "cidade": "Pamukkale",
+      "tipo": "Paisagem natural",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "As piscinas termais de Pamukkale são alimentadas por águas geotérmicas associadas ao sistema de falhas da região. A temperatura e a disponibilidade de água variam por setor e gestão, e nem todas as bacias brancas são piscinas de banho. A famosa Piscina Antiga (Antique Pool/Cleopatra Pool) é uma instalação distinta, com ruínas submersas e regras próprias; não presumir que esteja incluída no ingresso ou no passeio.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Diferencie as piscinas rasas de travertino, que são formações naturais protegidas, da piscina termal comercializada como Antique Pool. Confirme abertura, preço, necessidade de ingresso adicional e regras de banho na data da visita.",
+        "refs": [
+          [
+            "UNESCO – Hierapolis-Pamukkale",
+            "https://whc.unesco.org/en/list/485"
+          ],
+          [
+            "Turkish Museums – Hierapolis/Pamukkale visitor information",
+            "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%E2%80%94%20Pamukkale&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d5-24",
+      "dia": 5,
+      "nome": "Cidade antiga de Hierápolis",
+      "original": "Hierapolis",
+      "cidade": "Pamukkale",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Hierápolis foi fundada pelos reis atálidas de Pérgamo no século II a.C. como cidade termal junto às fontes de Pamukkale. Incorporada ao domínio romano em 133 a.C., cresceu como centro urbano, religioso e de cura. Após o terremoto de 60 d.C., foi reconstruída com traçado urbano romano. Na Antiguidade Tardia tornou-se importante centro cristão, associado à memória do apóstolo Filipe. A cidade reúne banhos, ruas colunadas, templos, igrejas, teatro e necrópole.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a integração entre a cidade e a paisagem termal, o traçado urbano, as portas, banhos, ruas e edifícios públicos. A visita é extensa e exposta ao sol; planeje água, proteção solar e calçado adequado.",
+        "refs": [
+          [
+            "UNESCO – Hierapolis-Pamukkale",
+            "https://whc.unesco.org/en/list/485"
+          ],
+          [
+            "Turkish Museums – Hierapolis/Pamukkale visitor information",
+            "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Hierapolis%20Pamukkale&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d5-25",
+      "dia": 5,
+      "nome": "Teatro de Hierápolis",
+      "original": "Hierapolis Antik Tiyatrosu",
+      "cidade": "Pamukkale",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O teatro de Hierápolis foi construído na época romana e recebeu importantes intervenções, especialmente sob os imperadores da dinastia severiana, no século III d.C. A cavea aproveita a encosta e o edifício cênico preserva elementos decorativos e relevos ligados a cerimônias e mitologia. É um dos monumentos mais expressivos da cidade e permite compreender a função política, cívica e espetacular dos teatros romanos.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a cavea, os acessos radiais, a orchestra e a scaenae frons. Repare nos relevos preservados, sem tocar ou subir em áreas fechadas. O estado de acesso pode mudar por conservação.",
+        "refs": [
+          [
+            "UNESCO – Hierapolis-Pamukkale",
+            "https://whc.unesco.org/en/list/485"
+          ],
+          [
+            "Turkish Museums – Hierapolis/Pamukkale visitor information",
+            "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Hierapolis%20Antik%20Tiyatrosu%20Pamukkale&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d5-26",
+      "dia": 5,
+      "nome": "Necrópole de Hierápolis",
+      "original": "Hierapolis Nekropolü",
+      "cidade": "Pamukkale",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A necrópole de Hierápolis é uma das maiores áreas funerárias da Anatólia antiga e estende-se ao longo das vias de acesso à cidade. Reúne túmulos de diferentes formas e épocas, incluindo sarcófagos, tumbas familiares, túmulos monumentais e estruturas de câmara. Sua extensão e diversidade revelam práticas funerárias, crenças sobre a morte, diferenças de status e a importância de Hierápolis como destino de cura e peregrinação.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a variedade tipológica, inscrições, decoração e localização dos túmulos em relação às antigas estradas. Não entre em câmaras nem toque em inscrições; a área é sítio arqueológico protegido.",
+        "refs": [
+          [
+            "UNESCO – Hierapolis-Pamukkale",
+            "https://whc.unesco.org/en/list/485"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Hierapolis%20Nekropol%C3%BC%20Pamukkale&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d6-27",
+      "dia": 6,
+      "nome": "Cidade antiga de Éfeso",
+      "original": "Efes",
+      "cidade": "Éfeso / Selçuk",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Éfeso possui uma longa história de ocupação, com assentamentos na região desde o sétimo milênio a.C. e uma cidade grega jônica que se tornou grande centro helenístico e romano. A cidade floresceu como capital da província romana da Ásia e porto conectado ao Mediterrâneo, embora o assoreamento do porto e mudanças costeiras tenham alterado sua posição. Também foi centro cristão importante, associado a Paulo, aos concílios e à tradição mariana.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Leia a cidade como um sistema urbano: ruas, ágoras, fontes, banhos, casas, templos, teatro, biblioteca e porto antigo. A visita exige caminhada longa e exposição solar. A entrada superior/inferior e a ordem de percurso podem ser condicionadas pelo acesso vigente.",
+        "refs": [
+          [
+            "UNESCO – Ephesus",
+            "https://whc.unesco.org/en/list/1018"
+          ],
+          [
+            "Ministry of Culture and Tourism – Ephesus",
+            "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Efes%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d6-28",
+      "dia": 6,
+      "nome": "Templo de Adriano",
+      "original": "Hadrian Tapınağı",
+      "cidade": "Éfeso / Selçuk",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Templo de Adriano, na Rua dos Curetes, é um pequeno edifício honorífico do século II d.C., dedicado ao imperador Adriano e ligado à representação do poder imperial na cidade. A fachada apresenta arco, colunas e frontão, enquanto o interior preserva decoração em relevo e elementos associados à mitologia e à fundação de Éfeso. A estrutura que se vê hoje resulta também de reconstruções e anastilose arqueológica.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe o arco central, o frontão, as colunas coríntias e os relevos da decoração interior, incluindo a figura associada à Medusa. Repare na escala menor em comparação com a biblioteca e o teatro: monumentos de rua tinham funções cívicas e memoriais distintas.",
+        "refs": [
+          [
+            "UNESCO – Ephesus",
+            "https://whc.unesco.org/en/list/1018"
+          ],
+          [
+            "Ministry of Culture and Tourism – Ephesus",
+            "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Hadrian%20Tap%C4%B1na%C4%9F%C4%B1%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d6-29",
+      "dia": 6,
+      "nome": "Biblioteca de Celso",
+      "original": "Celsus Kütüphanesi",
+      "cidade": "Éfeso / Selçuk",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Biblioteca de Celso foi erguida no início do século II d.C. como monumento funerário e biblioteca pública em homenagem a Tibério Júlio Celso Polemeano, governador romano da província da Ásia. Seu filho Aquila financiou a construção. A fachada de dois andares, com nichos, colunas e estátuas alegóricas, tornou-se um dos símbolos de Éfeso. Os rolos eram armazenados em nichos e protegidos de umidade por paredes duplas.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a fachada teatral, a simetria, as colunas, os nichos e as personificações de virtudes. Lembre que o interior original não era uma sala de leitura moderna: a biblioteca tinha função de guarda de rolos, memória familiar e prestígio cívico.",
+        "refs": [
+          [
+            "UNESCO – Ephesus",
+            "https://whc.unesco.org/en/list/1018"
+          ],
+          [
+            "Ministry of Culture and Tourism – Ephesus",
+            "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Celsus%20K%C3%BCt%C3%BCphanesi%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d6-30",
+      "dia": 6,
+      "nome": "Grande Teatro de Éfeso",
+      "original": "Efes Büyük Tiyatrosu",
+      "cidade": "Éfeso / Selçuk",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Grande Teatro de Éfeso foi construído no período helenístico e ampliado durante o domínio romano, alcançando capacidade estimada em dezenas de milhares de espectadores. Era espaço de apresentações, assembleias e manifestações públicas. Sua posição no eixo da antiga Rua do Porto conectava o centro urbano ao antigo litoral, hoje afastado pelo assoreamento da planície.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a cavea escavada na encosta, os setores de assentos, corredores, orchestra e vestígios do edifício cênico. A acústica e a escala revelam a importância da reunião pública na cidade antiga. Não ultrapasse barreiras de conservação.",
+        "refs": [
+          [
+            "UNESCO – Ephesus",
+            "https://whc.unesco.org/en/list/1018"
+          ],
+          [
+            "Ministry of Culture and Tourism – Ephesus",
+            "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Efes%20B%C3%BCy%C3%BCk%20Tiyatrosu%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d6-31",
+      "dia": 6,
+      "nome": "Ágora",
+      "original": "Agora",
+      "cidade": "Éfeso / Selçuk",
+      "tipo": "Ruína arqueológica",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Ágora de Éfeso era o espaço central de atividades comerciais e cívicas, com funções que variaram entre períodos helenístico e romano. O termo 'ágora' pode designar diferentes praças na cidade, incluindo a Ágora Comercial próxima à biblioteca e ao porto, e a Ágora Estatal em outro setor. O roteiro não esclarece qual ponto o guia chamará simplesmente de 'Ágora'; confirmar a identificação no mapa do operador.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe os limites da praça, pórticos, acessos e relação com ruas principais. Não confundir automaticamente a Ágora Comercial com a Ágora Estatal; o guia deve apontar qual conjunto está incluído.",
+        "refs": [
+          [
+            "UNESCO – Ephesus",
+            "https://whc.unesco.org/en/list/1018"
+          ],
+          [
+            "Ministry of Culture and Tourism – Ephesus",
+            "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Agora%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d6-32",
+      "dia": 6,
+      "nome": "Casa da Virgem Maria",
+      "original": "Meryem Ana Evi",
+      "cidade": "Éfeso / Selçuk",
+      "tipo": "Igreja",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Casa da Virgem Maria (Meryem Ana Evi), perto de Éfeso, é um santuário cristão associado a uma tradição segundo a qual Maria teria vivido ali com o apóstolo João. A identificação ganhou projeção no século XIX, ligada às visões da religiosa alemã Anne Catherine Emmerich e a investigações posteriores. A tradição é importante para peregrinos católicos e ortodoxos, mas não há comprovação arqueológica conclusiva de que a casa tenha sido residência histórica de Maria.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a pequena capela, os espaços de oração e a fonte/paredão de pedidos, respeitando o caráter devocional do local. Diferencie a tradição de peregrinação da evidência histórica: o valor religioso do santuário não depende de apresentar a atribuição como fato comprovado.",
+        "refs": [
+          [
+            "UNESCO – Ephesus",
+            "https://whc.unesco.org/en/list/1018"
+          ],
+          [
+            "Ministry of Culture and Tourism – Ephesus",
+            "https://www.ktb.gov.tr/EN-398042/ephesus.html"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Meryem%20Ana%20Evi%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-33",
+      "dia": 7,
+      "nome": "Vila de Mastic",
+      "original": "Mastichochoria",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Cidade/vila",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Mastichochoria significa 'aldeias da mástique' e designa o conjunto de povoados do sul de Quios ligados à produção da resina aromática obtida da árvore Pistacia lentiscus var. chia. A colheita, as incisões no tronco, a limpeza e a secagem das lágrimas de mástique moldaram a economia, a paisagem agrícola e a arquitetura defensiva das aldeias. A tradição é patrimônio cultural e identidade regional da ilha.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe os campos de lentisco, os pequenos recintos de cultivo, a organização das aldeias e as etapas de coleta e secagem. A produção ocorre em ciclos sazonais; a visita não garante demonstração de colheita fora da época.",
+        "refs": [
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ],
+          [
+            "Discover Greece – Mastic traditions of Chios",
+            "https://www.discovergreece.com/experiences/exploring-mastic-traditions-chios"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Mastichochoria%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-34",
+      "dia": 7,
+      "nome": "Região de Kambos",
+      "original": "Κάμπος",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Paisagem natural",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Kambos é uma fértil planície histórica próxima à cidade de Quios, marcada por pomares cítricos, muros altos de pedra, portões ornamentados e mansões de famílias mercantis, muitas delas ligadas à presença genovesa e à elite local. A área expressa uma paisagem agrária e residencial singular, em que a água, os pomares e as propriedades muradas estruturaram a economia e a sociabilidade.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe os muros contínuos, portais de pedra, mansões, pomares e sistemas de irrigação. Muitas propriedades são privadas; não entrar sem autorização. Kambos é uma região, não um único monumento com horário uniforme.",
+        "refs": [
+          [
+            "Discover Greece – Chios",
+            "https://www.discovergreece.com/north-aegean-islands/chios"
+          ],
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%9A%CE%AC%CE%BC%CF%80%CE%BF%CF%82%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-35",
+      "dia": 7,
+      "nome": "Vila de Armolia",
+      "original": "Αρμόλια",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Cidade/vila",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Armolia é uma das aldeias do sul de Quios associadas à rede das Mastichochoria. É conhecida pelo trabalho tradicional de cerâmica e pela localização de cruzamento entre povoados produtores de mástique. A aldeia foi reconstruída em grande parte, mas conserva ruas estreitas, casas de pedra e uma tradição artesanal viva. Nas proximidades há o Castelo de Apolichnon, fortificação genovesa do século XV, que não deve ser confundida com o centro da aldeia.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe oficinas de cerâmica, recipientes utilitários, ruas de pedra e a relação do povoado com as rotas para as aldeias do sul. A fonte turística de Chios situa Armolia a cerca de 20 km da cidade de Quios; confirme o ponto exato da parada do passeio.",
+        "refs": [
+          [
+            "Chios Travel Guide – Armolia",
+            "https://www.chios.gr/en/armolia"
+          ],
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%91%CF%81%CE%BC%CF%8C%CE%BB%CE%B9%CE%B1%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-36",
+      "dia": 7,
+      "nome": "Vila medieval de Mesta",
+      "original": "Μεστά",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Cidade/vila",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Mesta é uma das aldeias medievais mais bem preservadas de Quios, organizada como povoado fortificado durante o período genovês. As casas de pedra formam um perímetro defensivo quase contínuo e as ruas estreitas, arcos e passagens criam um traçado labiríntico. A produção de mástique e a necessidade de defesa moldaram sua arquitetura. A aldeia é monumento histórico protegido.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe o sistema de ruas estreitas, os arcos que conectam casas, as entradas controladas e a praça central. A arquitetura não é cenográfica: a forma compacta tinha função defensiva e social. Respeite residências habitadas.",
+        "refs": [
+          [
+            "Discover Greece – Medieval villages of Chios",
+            "https://www.discovergreece.com/experiences/medieval-village-hopping-chios"
+          ],
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%9C%CE%B5%CF%83%CF%84%CE%AC%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-37",
+      "dia": 7,
+      "nome": "Igreja Megalos Taksiarhis",
+      "original": "Μέγας Ταξιάρχης",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Igreja",
+      "opcional": true,
+      "pendente": "Correspondência provável: igreja dos Taxiarchis em Mesta. Aguardando confirmação.",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O nome Megalos Taksiarchis ('Grande Arcanjo') pode referir-se à igreja principal de Taxiarchis em Mesta, também conhecida como igreja nova/grande, construída no século XIX, ou pode ser usado de modo impreciso pelo operador para outro templo dedicado aos Arcanjos. A aldeia também possui a igreja antiga de Taxiarchis, monumento do século XV com iconóstase de madeira entalhada. A identificação exata do roteiro precisa ser confirmada antes de atribuir uma ficha arquitetônica única.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Confirmar com o guia se a parada é a igreja antiga de Palios Taxiarchis ou a igreja maior/nova de Taxiarchis na praça. Em ambas, observar iconóstase, ícones, organização da nave e elementos litúrgicos, sem fotografar durante culto se houver restrição.",
+        "refs": [
+          [
+            "Discover Greece – Medieval villages of Chios",
+            "https://www.discovergreece.com/experiences/medieval-village-hopping-chios"
+          ],
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%9C%CE%AD%CE%B3%CE%B1%CF%82%20%CE%A4%CE%B1%CE%BE%CE%B9%CE%AC%CF%81%CF%87%CE%B7%CF%82%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-38",
+      "dia": 7,
+      "nome": "Vila de Pyrgi",
+      "original": "Πυργί",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Cidade/vila",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Pyrgi é uma das aldeias medievais mais conhecidas de Quios e integra as Mastichochoria. Sua arquitetura destaca-se pelos xysta, padrões geométricos em preto e branco raspados ou aplicados nas fachadas, que criam superfícies decorativas singulares. O povoado desenvolveu-se em contexto defensivo e agrícola, ligado à produção de mástique. A malha compacta e as casas de pedra preservam a memória do período genovês.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe os padrões xysta, as ruas estreitas, os portais e a relação entre fachadas decoradas e defesa. Os desenhos variam de casa para casa; procure padrões geométricos e motivos repetidos. Não confundir a igreja dos Santos Apóstolos com a igreja maior da aldeia.",
+        "refs": [
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ],
+          [
+            "Discover Greece – Chios",
+            "https://www.discovergreece.com/north-aegean-islands/chios"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%A0%CF%85%CF%81%CE%B3%CE%AF%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-39",
+      "dia": 7,
+      "nome": "Igreja dos Santos Apóstolos (Agioi Apostoli)",
+      "original": "Άγιοι Απόστολοι",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Igreja",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Igreja dos Santos Apóstolos de Pyrgi é um monumento bizantino, geralmente datado do século XIV, cuja planta e decoração se relacionam com a tradição arquitetônica de igrejas cruciformes e com modelos importantes de Quios, como o katholikon de Nea Moni. O interior conserva pinturas murais e elementos litúrgicos que testemunham a continuidade do cristianismo ortodoxo na ilha.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a organização da igreja, a cúpula, a alvenaria exterior, os afrescos e a iconografia, se o interior estiver aberto. A conservação de pinturas exige distância e proibição de flash quando indicada.",
+        "refs": [
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ],
+          [
+            "Discover Greece – Medieval villages of Chios",
+            "https://www.discovergreece.com/experiences/medieval-village-hopping-chios"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%86%CE%B3%CE%B9%CE%BF%CE%B9%20%CE%91%CF%80%CF%8C%CF%83%CF%84%CE%BF%CE%BB%CE%BF%CE%B9%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d7-40",
+      "dia": 7,
+      "nome": "Praia Mavra Volia",
+      "original": "Μαύρα Βόλια, Emporios",
+      "cidade": "Quios (Chios), Grécia",
+      "tipo": "Paisagem natural",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Mavra Volia, em Emporios, é uma praia vulcânica famosa por seus seixos negros, formados por materiais vulcânicos associados à geologia do sul de Quios. A cor escura contrasta com o mar e a paisagem rochosa. É uma paisagem natural, não uma praia de areia; o substrato pode aquecer ao sol e a entrada na água pode ser pedregosa.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe os seixos negros e a transição entre costa rochosa e mar. Não retire pedras, pois são parte do patrimônio natural. Confirme condições de mar, acessos e serviços; a praia pode ter pouca sombra e infraestrutura variável.",
+        "refs": [
+          [
+            "Discover Greece – Chios",
+            "https://www.discovergreece.com/north-aegean-islands/chios"
+          ],
+          [
+            "Chios Travel Guide – Mastiha Villages",
+            "https://www.chios.gr/en/anaklipse-ti-xio/%CF%80%CF%81%CE%BF%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CE%BC%CE%B5%CE%BD%CE%B5%CF%82-%CE%B4%CE%B9%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AD%CF%82/%CE%BC%CE%B1%CF%83%CF%84%CE%B9%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9%CE%B1"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%CE%9C%CE%B1%CF%8D%CF%81%CE%B1%20%CE%92%CF%8C%CE%BB%CE%B9%CE%B1%2C%20Emporios%20Quios%20%28Chios%29%2C%20Gr%C3%A9cia&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d8-41",
+      "dia": 8,
+      "nome": "Cidade de Bursa",
+      "original": "Bursa",
+      "cidade": "Bursa",
+      "tipo": "Cidade/vila",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Bursa foi uma das primeiras capitais do Estado otomano, após sua conquista no início do século XIV, e tornou-se centro político, religioso, comercial e artesanal. Sua posição junto às rotas entre Anatólia e Europa e a produção de seda contribuíram para sua prosperidade. O conjunto urbano conserva mesquitas, túmulos, mercados, hans e estruturas ligadas à formação da arquitetura otomana.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Leia a cidade como laboratório da primeira arquitetura otomana: cúpulas, pórticos, mesquitas de planta invertida em T, complexos religiosos e mercados. A visita ao centro histórico deve ser entendida em relação à expansão urbana moderna e à continuidade da vida comercial.",
+        "refs": [
+          [
+            "GoTürkiye – Ottoman Wonders",
+            "https://goturkiye.com/culturaljourneys/ottoman-wonders"
+          ],
+          [
+            "GoTürkiye – Imperial Ottoman Mosques",
+            "https://goturkiye.com/faith/imperial-ottoman-mosques"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Bursa%20Bursa&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d8-42",
+      "dia": 8,
+      "nome": "Grande Mesquita de Bursa",
+      "original": "Ulu Camii",
+      "cidade": "Bursa",
+      "tipo": "Mesquita",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Grande Mesquita de Bursa (Ulu Cami) foi construída no reinado de Bayezid I, entre 1396 e 1400, após a campanha otomana no Danúbio. Sua planta hipostila apresenta vinte cúpulas apoiadas em pilares robustos, uma solução marcante da arquitetura otomana inicial. O interior é célebre por inscrições caligráficas realizadas por mestres de diferentes épocas e por uma fonte de ablução situada no espaço interno.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe as vinte cúpulas, pilares, fonte central, minbar de madeira entalhada e painéis caligráficos. A mesquita é ativa; horários de oração podem limitar a visita e é necessário respeitar vestimenta e retirada de calçados.",
+        "refs": [
+          [
+            "GoTürkiye – Ottoman Wonders",
+            "https://goturkiye.com/culturaljourneys/ottoman-wonders"
+          ],
+          [
+            "GoTürkiye – Imperial Ottoman Mosques",
+            "https://goturkiye.com/faith/imperial-ottoman-mosques"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Ulu%20Camii%20Bursa&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d8-43",
+      "dia": 8,
+      "nome": "Mesquita Verde",
+      "original": "Yeşil Camii",
+      "cidade": "Bursa",
+      "tipo": "Mesquita",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Mesquita Verde (Yeşil Cami) foi encomendada por Mehmed I e concluída em 1419, integrando um complexo dinástico em Bursa. É um exemplo fundamental da arquitetura otomana inicial, com planta em T invertido, espaços abobadados e decoração cerâmica em tons de verde e turquesa. O projeto é associado ao arquiteto Hacı İvaz Paşa e demonstra a sofisticação técnica e ornamental da corte após o interregno otomano.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe o portal de pedra, muqarnas, azulejos, nichos, cúpulas e organização dos espaços. A cor verde-turquesa que dá nome à mesquita deve ser lida como resultado de cerâmica arquitetônica, não pintura superficial.",
+        "refs": [
+          [
+            "GoTürkiye – Ottoman Wonders",
+            "https://goturkiye.com/culturaljourneys/ottoman-wonders"
+          ],
+          [
+            "GoTürkiye – Imperial Ottoman Mosques",
+            "https://goturkiye.com/faith/imperial-ottoman-mosques"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Ye%C5%9Fil%20Camii%20Bursa&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d8-44",
+      "dia": 8,
+      "nome": "Túmulo Verde",
+      "original": "Yeşil Türbe",
+      "cidade": "Bursa",
+      "tipo": "Monumento",
+      "opcional": false,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Túmulo Verde (Yeşil Türbe) foi construído para o sultão Mehmed I, falecido em 1421, e integra o conjunto dinástico da Mesquita Verde. Seu volume octogonal, cobertura em cúpula e revestimento de azulejos verdes e turquesa fazem dele um dos mausoléus mais reconhecíveis do início otomano. O monumento associa memória dinástica, devoção e representação visual do poder.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a forma octogonal, a cúpula, o revestimento cerâmico e a decoração do cenotáfio. Diferencie o sarcófago simbólico visível do local de sepultamento propriamente dito, conforme a organização interna do túmulo.",
+        "refs": [
+          [
+            "GoTürkiye – Ottoman Wonders",
+            "https://goturkiye.com/culturaljourneys/ottoman-wonders"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Ye%C5%9Fil%20T%C3%BCrbe%20Bursa&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-45",
+      "dia": 9,
+      "nome": "Bazar Egípcio",
+      "original": "Mısır Çarşısı",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Bazar Egípcio (Mısır Çarşısı), também chamado Bazar das Especiarias, foi construído no século XVII como parte do complexo da Nova Mesquita (Yeni Cami), em Eminönü. Seu nome turco deriva de 'Egito', associado ao comércio de mercadorias e receitas fiscais ligadas às províncias otomanas. Ao longo do tempo, tornou-se mercado de especiarias, ervas, doces, frutos secos e produtos alimentares.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a planta em L, as entradas, a abóbada e a organização das lojas. Compare a função de mercado local com a experiência turística atual. Produtos e preços variam; a visita deve respeitar o fluxo de comércio.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ],
+          [
+            "GoTürkiye – Grand Bazaar",
+            "https://goturkiye.com/istanbul/grand-bazaar"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=M%C4%B1s%C4%B1r%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-46",
+      "dia": 9,
+      "nome": "Estreito do Bósforo",
+      "original": "İstanbul Boğazı",
+      "cidade": "Istambul",
+      "tipo": "Paisagem natural",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Bósforo é o estreito natural que conecta o Mar Negro ao Mar de Mármara e separa geograficamente Europa e Ásia. Seu regime de correntes superficiais e profundas, tráfego marítimo e posição estratégica moldaram a história de Bizâncio, Constantinopla e Istambul. As margens concentram fortalezas, palácios, vilas de madeira, bairros e infraestrutura portuária de diferentes períodos.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a largura variável do estreito, correntes, pontes, fortalezas e a ocupação das duas margens. O passeio de barco permite entender a geografia estratégica da cidade; o itinerário exato, duração e embarcadouro dependem do operador.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ],
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%C4%B0stanbul%20Bo%C4%9Faz%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-47",
+      "dia": 9,
+      "nome": "Palácio Dolmabahçe",
+      "original": "Dolmabahçe Sarayı",
+      "cidade": "Istambul",
+      "tipo": "Palácio",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Palácio Dolmabahçe foi construído no século XIX, durante o reinado de Abdülmecid I, e inaugurado em 1856. Representa a ocidentalização da corte otomana e a mudança do centro cerimonial para a margem do Bósforo. Combina organização espacial inspirada na casa tradicional turca com decoração barroca, rococó e neoclássica, além de materiais importados e artesanato otomano. Foi também residência e local de trabalho de Atatürk em Istambul.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe o salão cerimonial, escadarias, cristais, lustres, tapetes Hereke, mobiliário e a relação do palácio com o Bósforo. A visita costuma ser organizada por setores e possui regras específicas de fotografia. A fonte oficial informa fechamento às segundas; confirmar feriados e bilhetes.",
+        "refs": [
+          [
+            "National Palaces – Dolmabahçe Palace",
+            "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Dolmabah%C3%A7e%20Saray%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-48",
+      "dia": 9,
+      "nome": "Palácio Çırağan",
+      "original": "Çırağan Sarayı",
+      "cidade": "Istambul",
+      "tipo": "Palácio",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Palácio Çırağan foi construído no século XIX como residência imperial otomana na margem europeia do Bósforo. O edifício atual foi associado ao sultão Abdülaziz e concluído na década de 1870, com linguagem eclética e forte influência europeia. Após incêndio em 1910, grande parte do palácio foi destruída; o edifício foi restaurado e adaptado a hotel de luxo. Portanto, o acesso interno não equivale a visita pública de museu.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a fachada voltada para o Bósforo, a composição palaciana e o contraste entre a estrutura histórica e o uso hoteleiro contemporâneo. Confirmar se o circuito prevê apenas vista externa; não prometer entrada nos salões.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%C3%87%C4%B1ra%C4%9Fan%20Saray%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-49",
+      "dia": 9,
+      "nome": "Fortaleza Rumeli Hisarı",
+      "original": "Rumeli Hisarı",
+      "cidade": "Istambul",
+      "tipo": "Monumento",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Rumeli Hisarı foi construída por Mehmed II em 1452, na margem europeia do Bósforo, pouco antes da conquista de Constantinopla. Em conjunto com a fortaleza de Anadolu Hisarı, na margem asiática, permitia controlar a passagem marítima e impedir reforços pelo estreito. Torres e muralhas adaptam-se ao terreno íngreme e à linha costeira, formando um sistema militar estratégico.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a implantação no relevo, as torres principais, muralhas, ameias e a visão do ponto mais estreito do Bósforo. A fortaleza é um espaço museológico e de ruínas; áreas podem fechar por restauração ou segurança.",
+        "refs": [
+          [
+            "UNESCO – Historic Areas of Istanbul",
+            "https://whc.unesco.org/en/list/356"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Rumeli%20Hisar%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-50",
+      "dia": 9,
+      "nome": "Praça Taksim",
+      "original": "Taksim Meydanı",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Praça Taksim tornou-se um dos principais espaços cívicos da Istambul moderna, associada à expansão de Beyoğlu e ao sistema de distribuição de água otomano que deu nome ao local (taksim, distribuição). No século XX, foi palco de manifestações, celebrações nacionais e disputas políticas. Sua forma atual foi alterada por projetos urbanos e obras de infraestrutura.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe o Monumento à República, os eixos de circulação, o acesso à İstiklal e as camadas de urbanização contemporânea. A praça é espaço público vivo, com eventos e controles variáveis.",
+        "refs": [
+          [
+            "GoTürkiye – İstiklal Caddesi",
+            "https://goturkiye.com/istanbul/istiklal-caddesi-grande-rue-de-pera"
+          ],
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Taksim%20Meydan%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-51",
+      "dia": 9,
+      "nome": "Monumento à República",
+      "original": "Cumhuriyet Anıtı",
+      "cidade": "Istambul",
+      "tipo": "Monumento",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Monumento à República (Cumhuriyet Anıtı), inaugurado em 1928 na Praça Taksim, foi esculpido por Pietro Canonica. Celebra a fundação da República Turca em 1923 e apresenta figuras de Atatürk, companheiros da Guerra de Independência e personagens associados à construção do novo Estado. A composição tem leitura política e memorial e combina referências visuais modernas com linguagem monumental.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe os dois lados da composição, a representação de Atatürk em diferentes contextos e os personagens ao redor. Leia o monumento como narrativa oficial da fundação republicana, não como retrato neutro de toda a história política turca.",
+        "refs": [
+          [
+            "GoTürkiye – İstiklal Caddesi",
+            "https://goturkiye.com/istanbul/istiklal-caddesi-grande-rue-de-pera"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Cumhuriyet%20An%C4%B1t%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-52",
+      "dia": 9,
+      "nome": "Rua Istiklal",
+      "original": "İstiklal Caddesi",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "İstiklal Caddesi, antiga Grande Rue de Péra, foi uma avenida central da vida cosmopolita de Beyoğlu no final do período otomano. Em 1923 recebeu o nome de Avenida da Independência. O percurso reúne edifícios do século XIX e início do XX, passagens comerciais, consulados históricos, igrejas, cinemas, lojas e o bonde nostálgico. A rua expressa a transformação de Pera em espaço de comércio, diplomacia e cultura urbana.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe fachadas neoclássicas, art nouveau e art déco, passagens cobertas, igrejas e edifícios de instituições estrangeiras. A avenida é longa e movimentada; explorar travessas e passagens revela camadas que a caminhada pelo eixo principal não mostra.",
+        "refs": [
+          [
+            "GoTürkiye – İstiklal Caddesi",
+            "https://goturkiye.com/istanbul/istiklal-caddesi-grande-rue-de-pera"
+          ],
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%C4%B0stiklal%20Caddesi%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-53",
+      "dia": 9,
+      "nome": "Igreja Católica Armênia",
+      "original": "?",
+      "cidade": "Istambul",
+      "tipo": "Igreja",
+      "opcional": true,
+      "pendente": "Identificação específica pendente; nenhuma igreja foi escolhida.",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A identificação 'Igreja Católica Armênia' do roteiro é insuficiente para determinar um edifício. Em Beyoğlu existem várias igrejas e instituições armênias católicas; entre as possibilidades documentadas estão Surp Hovhan Vosgeperan, Surp Asdvadzazin e outras igrejas da arquidiocese. Não é correto escolher uma delas sem o nome, endereço ou fotografia fornecida pelo operador.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Manter como ponto a confirmar. Pedir ao guia o nome turco/armênio e endereço. Após confirmação, a ficha deve explicar a tradição católica armênia, a liturgia, os ícones, a língua e a história da comunidade local, sem misturar igrejas apostólicas armênias com católicas.",
+        "refs": [
+          [
+            "Armenian Catholic Archdiocese of Istanbul – church directory",
+            "https://www.armcatistanbul.org/en/iletisim.php"
+          ],
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%3F%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-54",
+      "dia": 9,
+      "nome": "Igreja Ortodoxa Grega",
+      "original": "?",
+      "cidade": "Istambul",
+      "tipo": "Igreja",
+      "opcional": true,
+      "pendente": "Identificação específica pendente; nenhuma igreja foi escolhida.",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A expressão 'Igreja Ortodoxa Grega' também não identifica um edifício específico: há diversas igrejas gregas ortodoxas em Beyoğlu e Galata, ligadas à antiga comunidade rum. A escolha não deve ser arbitrária. Entre os templos conhecidos da região está a Igreja de Hagia Triada, na Praça Taksim, mas não há evidência suficiente no roteiro para concluir que seja a parada pretendida.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Ponto pendente. Confirmar nome original, endereço ou fotografia com o operador. A ficha final deverá distinguir arquitetura ortodoxa, iconóstase, ícones, nave, santuário e calendário litúrgico, sem atribuir detalhes de um templo a outro.",
+        "refs": [
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ],
+          [
+            "GoTürkiye – Byzantium Along the Golden Horn",
+            "https://goturkiye.com/faith/byzantium-along-the-golden-horn"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%3F%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-55",
+      "dia": 9,
+      "nome": "Passagem das Flores",
+      "original": "Çiçek Pasajı",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "Çiçek Pasajı, a Passagem das Flores, ocupa um edifício histórico de Beyoğlu associado ao antigo teatro Naum e à reconstrução comercial após o incêndio de 1870. A passagem tornou-se conhecida por restaurantes, cafés e comércio, refletindo a vida cosmopolita de Pera. Seu nome e sua função mudaram ao longo do tempo, acompanhando a transformação do bairro.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a cobertura envidraçada, as galerias, os detalhes de ferro e as fachadas comerciais. A passagem é um espaço comercial ativo; a experiência atual mistura patrimônio arquitetônico e restauração gastronômica.",
+        "refs": [
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ],
+          [
+            "GoTürkiye – İstiklal Caddesi",
+            "https://goturkiye.com/istanbul/istiklal-caddesi-grande-rue-de-pera"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%C3%87i%C3%A7ek%20Pasaj%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-56",
+      "dia": 9,
+      "nome": "Mercado de Peixe",
+      "original": "Balık Pazarı",
+      "cidade": "Istambul",
+      "tipo": "Bairro histórico",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "O Mercado de Peixe de Beyoğlu (Balık Pazarı) é um mercado urbano tradicional associado às ruas laterais da İstiklal, próximo à Passagem das Flores. A venda de pescado e produtos frescos integra a memória comercial de Pera e a cultura alimentar de Istambul. O nome pode referir-se ao mercado específico na rua Nevizade/Meşrutiyet ou a bancas de peixe da área; confirmar o ponto do passeio.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe bancas, produtos sazonais, organização de abastecimento e a relação entre mercado e restaurantes. O mercado é comércio em funcionamento, não um monumento com horário de visita formal. Não assumir que a parada inclui degustação ou refeição.",
+        "refs": [
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Bal%C4%B1k%20Pazar%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-57",
+      "dia": 9,
+      "nome": "Escola dos Dervixes",
+      "original": "?",
+      "cidade": "Istambul",
+      "tipo": "Monumento",
+      "opcional": true,
+      "pendente": "Galata Mevlevihanesi é candidata provável; sem confirmação.",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "'Escola dos Dervixes' não é uma identificação suficientemente precisa. Na região de Galata, a possibilidade mais provável é o Galata Mevlevihanesi, fundado em 1491 e considerado o primeiro convento Mevlevi de Istambul. Era uma tekke da ordem Mevlevi, associada à tradição sufi de Jalal ad-Din Rumi, à música, poesia e cerimônia do sema. Confirmar com o operador se este é o local referido.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Se for o Galata Mevlevihanesi, observar o salão de sema, galerias, instrumentos, objetos e espaços da tekke. Explicar o sema como prática ritual e espiritual, não como dança folclórica. A fonte do museu informa fechamento às segundas; confirmar antes da visita.",
+        "refs": [
+          [
+            "Galata Mevlevi House Museum",
+            "https://muze.gen.tr/muze-detay/galatamevlevi"
+          ],
+          [
+            "Turkish Museums – Galata Tower Museum",
+            "https://muze.gov.tr/muze-detay?distId=MRK&sectionId=GLT04&lang=en"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%3F%20Istambul&title=Special:MediaSearch&type=image"
+    },
+    {
+      "id": "d9-58",
+      "dia": 9,
+      "nome": "Torre de Galata",
+      "original": "Galata Kulesi",
+      "cidade": "Istambul",
+      "tipo": "Monumento",
+      "opcional": true,
+      "pendente": null,
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "fotos": [],
+      "ficha": {
+        "historia": "A Torre de Galata foi construída pelos genoveses em meados do século XIV como parte das fortificações da colônia de Galata, então situada em frente à Constantinopla bizantina. No período otomano, teve usos como prisão e torre de observação de incêndios. Danos por terremotos e incêndios motivaram reparos sucessivos. Hoje funciona como museu e mirante, com vista panorâmica da cidade e do Bósforo.",
+        "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
+        "observar": "Observe a planta cilíndrica, a alvenaria, a posição dominante sobre Galata e a vista do Corno de Ouro, da península histórica e do Bósforo. O roteiro original não inclui entrada; diferenciar observação externa de visita ao museu. Horários e preços mudam.",
+        "refs": [
+          [
+            "Turkish Museums – Galata Tower Museum",
+            "https://muze.gov.tr/muze-detay?distId=MRK&sectionId=GLT04&lang=en"
+          ],
+          [
+            "GoTürkiye – Cosmopolitan Istanbul",
+            "https://goturkiye.com/faith/cosmopolitan-istanbul"
+          ]
+        ],
+        "verificar": "Conteúdo de pesquisa inicial. Antes da versão final, revisar cronologia, regras atuais de acesso e a correspondência exata do ponto visitado. Coordenadas e fotografias licenciadas ainda não foram validadas."
+      },
+      "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
+      "localizacao_status": "nao_verificada",
+      "imagem_status": "licenca_pendente",
+      "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Galata%20Kulesi%20Istambul&title=Special:MediaSearch&type=image"
+    }
+  ]
+}
