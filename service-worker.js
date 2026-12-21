@@ -1,4 +1,4 @@
-const CACHE='guia-turquia-v4';
+const CACHE='guia-turquia-v5';
 const CORE=['./','./index.html','./manifest.json','./css/app.css','./js/app.js','./data/roteiro.json','./data/fontes.json','./data/validacoes_pendentes.json','./data/creditos_imagens.json','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 const IMAGE_HOSTS=['thumb.wikimedia.org','upload.wikimedia.org'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE);await self.skipWaiting()})()));
