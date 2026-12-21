@@ -55,7 +55,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Phanar_Greek_Orthodox_college_-_2012_panoramio.jpg/960px-Phanar_Greek_Orthodox_college_-_2012_panoramio.jpg",
+          "alt": "Liceu Grego Ortodoxo de Fener, em Istambul",
+          "credito": "Mister No",
+          "licenca": "CC BY 3.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Phanar_Greek_Orthodox_college_-_2012_panoramio.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by/3.0/",
+          "descricao": "Edifício histórico do Liceu Grego Ortodoxo de Fener.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "Fener é um bairro histórico do Corno de Ouro associado à comunidade grega ortodoxa de Constantinopla e à presença do Patriarcado Ecumênico. A paisagem atual reúne edifícios religiosos, escolas comunitárias, casas de madeira e construções de diferentes fases do período otomano e republicano. A história do bairro deve ser lida no contexto das comunidades não muçulmanas, das reformas otomanas do século XIX, das mudanças populacionais do século XX e da preservação patrimonial contemporânea.",
         "contexto": "Bairro multi-religioso; patrimônio urbano; comunidades gregas ortodoxas; Corno de Ouro.",
@@ -74,7 +85,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Fener%20Istambul&title=Special:MediaSearch&type=image"
     },
     {
@@ -89,7 +100,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Balat_houses.jpg/960px-Balat_houses.jpg",
+          "alt": "Casas históricas coloridas do bairro de Balat",
+          "credito": "Antoloji",
+          "licenca": "CC BY-SA 4.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Balat_houses.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "descricao": "Casas coloridas de Balat, Istambul.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "Balat é um bairro histórico da margem do Corno de Ouro cuja formação foi marcada por comunidades judaicas, gregas ortodoxas, armênias e muçulmanas. Suas ruas preservam vestígios de um tecido urbano residencial e comercial que mudou intensamente com migrações, incêndios, transformações econômicas e projetos de restauração. O nome é frequentemente relacionado ao grego Palation, mas a etimologia deve ser tratada como hipótese tradicional, não como fato documental definitivo.",
         "contexto": "Diversidade religiosa e linguística; vida de bairro; transformação urbana; conservação e gentrificação.",
@@ -108,7 +130,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Balat%20Istambul&title=Special:MediaSearch&type=image"
     },
     {
@@ -191,7 +213,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Topkapi_Palace%2C_Istanbul_%2852116768973%29.jpg/960px-Topkapi_Palace%2C_Istanbul_%2852116768973%29.jpg",
+          "alt": "Pátio do Palácio de Topkapi",
+          "credito": "Ninara",
+          "licenca": "CC BY 2.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Topkapi_Palace,_Istanbul_(52116768973).jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+          "descricao": "Pátio do Palácio de Topkapi, antiga residência dos sultões otomanos.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "Topkapı foi iniciado após a conquista otomana de Constantinopla por Mehmed II, a partir da década de 1460, e tornou-se residência dinástica e centro de governo por séculos. Diferentemente de um palácio europeu monobloco, organiza-se em pátios, pavilhões, jardins e setores com acesso progressivamente restrito. Ali funcionavam a administração imperial, audiências, tesouro, cozinha, espaços cerimoniais e a residência da família do sultão. No século XIX, a corte passou a privilegiar palácios junto ao Bósforo.",
         "contexto": "Mehmed II; administração imperial; protocolo da corte; quatro séculos de adaptações; museu republicano.",
@@ -210,7 +243,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Topkap%C4%B1%20Saray%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
     },
     {
@@ -323,7 +356,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Grand_Bazaar_%28Istanbul%29.jpg/1280px-Grand_Bazaar_%28Istanbul%29.jpg",
+          "alt": "Interior do Grande Bazar de Istambul",
+          "credito": "Nicolas Vigier",
+          "licenca": "CC0 1.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Grand_Bazaar_(Istanbul).jpg",
+          "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "descricao": "Interior do Grande Bazar de Istambul. Imagem em domínio público (CC0).",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "O Grande Bazar desenvolveu-se a partir de estruturas comerciais cobertas do século XV, associadas ao programa econômico de Mehmed II após a conquista. Ao longo dos séculos, expandiu-se por ruas, hans (caravançarais urbanos), bedestens e oficinas. Era parte de uma rede comercial que conectava produtores, artesãos, mercadores e rotas internacionais. O mercado atual combina comércio tradicional, turismo e serviços, preservando a lógica de ruas especializadas e espaços cobertos.",
         "contexto": "Mehmed II; bedesten; hans; guildas e comércio; mercado vivo.",
@@ -342,7 +386,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Kapal%C4%B1%C3%A7ar%C5%9F%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
     },
     {
@@ -357,7 +401,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/An%C4%B1tkabir%2C_Ankara.jpg/960px-An%C4%B1tkabir%2C_Ankara.jpg",
+          "alt": "Mausoléu de Atatürk em Anıtkabir, Ancara",
+          "credito": "Bernard Gagnon",
+          "licenca": "CC BY-SA 3.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir,_Ankara.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "descricao": "Mausoléu de Mustafa Kemal Atatürk em Ancara.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "Anıtkabir é o mausoléu monumental de Mustafa Kemal Atatürk, fundador da República da Turquia, falecido em 1938. O projeto vencedor de Emin Onat e Orhan Arda foi construído entre 1944 e 1953, combinando monumentalidade clássica, referências da arquitetura da Anatólia e linguagem cívica republicana. O complexo inclui a Via dos Leões, praça cerimonial, mausoléu e museu dedicado à Guerra de Independência e à vida de Atatürk.",
         "contexto": "República turca; Guerra de Independência; memória cívica; arquitetura monumental do século XX.",
@@ -372,7 +427,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=An%C4%B1tkabir%20Ancara&title=Special:MediaSearch&type=image"
     },
     {
@@ -412,7 +467,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hot_air_balloons_in_Cappadocia.jpg/960px-Hot_air_balloons_in_Cappadocia.jpg",
+          "alt": "Balões de ar quente sobre as colinas da Capadócia",
+          "credito": "Mygeorgianguide",
+          "licenca": "CC BY-SA 4.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Hot_air_balloons_in_Cappadocia.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "descricao": "Balões de ar quente sobre as colinas da Capadócia.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "O voo de balão na Capadócia é uma atividade contemporânea que permite observar do ar a paisagem vulcânica esculpida por erosão. A região combina depósitos de cinzas e tufos de antigos vulcões, especialmente Erciyes e Hasan Dağı, com formas como chaminés de fada, ravinas e vales. O voo depende de autorização aeronáutica e meteorologia; cancelamentos por vento são uma medida de segurança, não uma falha da operação.",
         "contexto": "Paisagem vulcânica; erosão; aviação turística regulamentada; meteorologia e segurança.",
@@ -431,7 +497,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=%E2%80%94%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
     },
     {
@@ -446,7 +512,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/G%C3%B6reme_National_Park_and_the_Rock_Sites_of_Cappadocia-110757.jpg/960px-G%C3%B6reme_National_Park_and_the_Rock_Sites_of_Cappadocia-110757.jpg",
+          "alt": "Formações rochosas e construções escavadas de Göreme",
+          "credito": "Francesco Bandarin / UNESCO",
+          "licenca": "CC BY-SA 3.0 IGO",
+          "origem": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_National_Park_and_the_Rock_Sites_of_Cappadocia-110757.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+          "descricao": "Parque Nacional de Göreme e sítios rupestres da Capadócia; fotografia fornecida pela UNESCO.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "O Museu a Céu Aberto de Göreme reúne igrejas, capelas, refeitórios e espaços monásticos escavados no tufo vulcânico, usados sobretudo entre os séculos X e XIII. A região tornou-se importante para comunidades cristãs e monásticas da Capadócia. Os interiores preservam pinturas murais com cenas bíblicas, ciclos cristológicos, santos e símbolos, oferecendo testemunho excepcional da arte bizantina pós-iconoclasta.",
         "contexto": "Cristianismo bizantino; monasticismo; afrescos; arquitetura escavada; UNESCO.",
@@ -465,7 +542,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=G%C3%B6reme%20A%C3%A7%C4%B1k%20Hava%20M%C3%BCzesi%20Capad%C3%B3cia&title=Special:MediaSearch&type=image"
     },
     {
@@ -717,7 +794,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Pamukkale_Travertines.jpg/960px-Pamukkale_Travertines.jpg",
+          "alt": "Terraços brancos de travertino e piscinas naturais de Pamukkale",
+          "credito": "Adilahredzuan001",
+          "licenca": "CC BY-SA 4.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Pamukkale_Travertines.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "descricao": "Terraços de travertino de Pamukkale.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "Pamukkale significa 'castelo de algodão' e descreve as cascatas brancas de travertino formadas por águas termais ricas em carbonato de cálcio. Ao emergir e perder dióxido de carbono, a água precipita calcita e constrói terraços, represas e piscinas rasas. O sistema geológico é dinâmico e sensível à vazão, ao manejo da água e à pressão turística. A paisagem integra, com Hierápolis, um sítio misto inscrito pela UNESCO.",
         "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
@@ -736,7 +824,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Pamukkale%20Travertenleri%20Pamukkale&title=Special:MediaSearch&type=image"
     },
     {
@@ -883,7 +971,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ancient_Ephesus_ruins.jpg/946px-Ancient_Ephesus_ruins.jpg",
+          "alt": "Ruínas arqueológicas da antiga cidade de Éfeso",
+          "credito": "Radosław Botev",
+          "licenca": "CC BY 3.0 PL",
+          "origem": "https://commons.wikimedia.org/wiki/File:Ancient_Ephesus_ruins.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by/3.0/pl/",
+          "descricao": "Ruínas arqueológicas da antiga cidade de Éfeso.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "Éfeso possui uma longa história de ocupação, com assentamentos na região desde o sétimo milênio a.C. e uma cidade grega jônica que se tornou grande centro helenístico e romano. A cidade floresceu como capital da província romana da Ásia e porto conectado ao Mediterrâneo, embora o assoreamento do porto e mudanças costeiras tenham alterado sua posição. Também foi centro cristão importante, associado a Paulo, aos concílios e à tradição mariana.",
         "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
@@ -902,7 +1001,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Efes%20%C3%89feso%20/%20Sel%C3%A7uk&title=Special:MediaSearch&type=image"
     },
     {
@@ -1393,7 +1492,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bursa_Ulu_Cami_2024.jpg/960px-Bursa_Ulu_Cami_2024.jpg",
+          "alt": "Fachada da Grande Mesquita de Bursa (Ulu Camii)",
+          "credito": "Derbrauni",
+          "licenca": "CC BY 4.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Bursa_Ulu_Cami_2024.jpg",
+          "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+          "descricao": "Fachada da Grande Mesquita de Bursa.",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "A Grande Mesquita de Bursa (Ulu Cami) foi construída no reinado de Bayezid I, entre 1396 e 1400, após a campanha otomana no Danúbio. Sua planta hipostila apresenta vinte cúpulas apoiadas em pilares robustos, uma solução marcante da arquitetura otomana inicial. O interior é célebre por inscrições caligráficas realizadas por mestres de diferentes épocas e por uma fonte de ablução situada no espaço interno.",
         "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
@@ -1412,7 +1522,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Ulu%20Camii%20Bursa&title=Special:MediaSearch&type=image"
     },
     {
@@ -1559,7 +1669,18 @@
       "grupo": null,
       "lat": null,
       "lon": null,
-      "fotos": [],
+      "fotos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Entrance_to_Dolmabah%C3%A7e_Palace%2C_Architectural_Panorama.jpg/960px-Entrance_to_Dolmabah%C3%A7e_Palace%2C_Architectural_Panorama.jpg",
+          "alt": "Entrada monumental do Palácio Dolmabahçe, Istambul",
+          "credito": "Julian Lupyan",
+          "licenca": "CC0 1.0",
+          "origem": "https://commons.wikimedia.org/wiki/File:Entrance_to_Dolmabah%C3%A7e_Palace,_Architectural_Panorama.jpg",
+          "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "descricao": "Entrada do Palácio Dolmabahçe. Imagem em domínio público (CC0).",
+          "status": "licenca_verificada"
+        }
+      ],
       "ficha": {
         "historia": "O Palácio Dolmabahçe foi construído no século XIX, durante o reinado de Abdülmecid I, e inaugurado em 1856. Representa a ocidentalização da corte otomana e a mudança do centro cerimonial para a margem do Bósforo. Combina organização espacial inspirada na casa tradicional turca com decoração barroca, rococó e neoclássica, além de materiais importados e artesanato otomano. Foi também residência e local de trabalho de Atatürk em Istambul.",
         "contexto": "Paisagem cultural e natural da região; conferir fontes locais específicas antes da publicação final.",
@@ -1574,7 +1695,7 @@
       },
       "pratica": "Confirmar horários, tarifas, fechamento semanal, regras de culto, acessibilidade e eventuais obras nos canais oficiais na semana da visita. O roteiro não informa a data exata nem o operador/ingresso incluído.",
       "localizacao_status": "nao_verificada",
-      "imagem_status": "licenca_pendente",
+      "imagem_status": "licenca_verificada",
       "busca_imagens_commons": "https://commons.wikimedia.org/w/index.php?search=Dolmabah%C3%A7e%20Saray%C4%B1%20Istambul&title=Special:MediaSearch&type=image"
     },
     {

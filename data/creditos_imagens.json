@@ -1,0 +1,104 @@
+{
+  "nota": "As imagens abaixo são carregadas do Wikimedia Commons; autor, licença e página-fonte são apresentados nas fichas. Para uso offline, toque em Preparar para uso offline > Baixar recursos e imagens enquanto estiver conectado.",
+  "imagens": [
+    {
+      "alt": "Liceu Grego Ortodoxo de Fener, em Istambul",
+      "credito": "Mister No",
+      "licenca": "CC BY 3.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Phanar_Greek_Orthodox_college_-_2012_panoramio.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by/3.0/",
+      "descricao": "Edifício histórico do Liceu Grego Ortodoxo de Fener.",
+      "atracao_id": "d2-1"
+    },
+    {
+      "alt": "Casas históricas coloridas do bairro de Balat",
+      "credito": "Antoloji",
+      "licenca": "CC BY-SA 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Balat_houses.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descricao": "Casas coloridas de Balat, Istambul.",
+      "atracao_id": "d2-2"
+    },
+    {
+      "alt": "Pátio do Palácio de Topkapi",
+      "credito": "Ninara",
+      "licenca": "CC BY 2.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Topkapi_Palace,_Istanbul_(52116768973).jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+      "descricao": "Pátio do Palácio de Topkapi, antiga residência dos sultões otomanos.",
+      "atracao_id": "d2-5"
+    },
+    {
+      "alt": "Interior do Grande Bazar de Istambul",
+      "credito": "Nicolas Vigier",
+      "licenca": "CC0 1.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Grand_Bazaar_(Istanbul).jpg",
+      "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "descricao": "Interior do Grande Bazar de Istambul. Imagem em domínio público (CC0).",
+      "atracao_id": "d2-9"
+    },
+    {
+      "alt": "Mausoléu de Atatürk em Anıtkabir, Ancara",
+      "credito": "Bernard Gagnon",
+      "licenca": "CC BY-SA 3.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir,_Ankara.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descricao": "Mausoléu de Mustafa Kemal Atatürk em Ancara.",
+      "atracao_id": "d3-10"
+    },
+    {
+      "alt": "Balões de ar quente sobre as colinas da Capadócia",
+      "credito": "Mygeorgianguide",
+      "licenca": "CC BY-SA 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Hot_air_balloons_in_Cappadocia.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descricao": "Balões de ar quente sobre as colinas da Capadócia.",
+      "atracao_id": "d4-12"
+    },
+    {
+      "alt": "Formações rochosas e construções escavadas de Göreme",
+      "credito": "Francesco Bandarin / UNESCO",
+      "licenca": "CC BY-SA 3.0 IGO",
+      "origem": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_National_Park_and_the_Rock_Sites_of_Cappadocia-110757.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "descricao": "Parque Nacional de Göreme e sítios rupestres da Capadócia; fotografia fornecida pela UNESCO.",
+      "atracao_id": "d4-13"
+    },
+    {
+      "alt": "Terraços brancos de travertino e piscinas naturais de Pamukkale",
+      "credito": "Adilahredzuan001",
+      "licenca": "CC BY-SA 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Pamukkale_Travertines.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descricao": "Terraços de travertino de Pamukkale.",
+      "atracao_id": "d5-22"
+    },
+    {
+      "alt": "Ruínas arqueológicas da antiga cidade de Éfeso",
+      "credito": "Radosław Botev",
+      "licenca": "CC BY 3.0 PL",
+      "origem": "https://commons.wikimedia.org/wiki/File:Ancient_Ephesus_ruins.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by/3.0/pl/",
+      "descricao": "Ruínas arqueológicas da antiga cidade de Éfeso.",
+      "atracao_id": "d6-27"
+    },
+    {
+      "alt": "Fachada da Grande Mesquita de Bursa (Ulu Camii)",
+      "credito": "Derbrauni",
+      "licenca": "CC BY 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Bursa_Ulu_Cami_2024.jpg",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "descricao": "Fachada da Grande Mesquita de Bursa.",
+      "atracao_id": "d8-42"
+    },
+    {
+      "alt": "Entrada monumental do Palácio Dolmabahçe, Istambul",
+      "credito": "Julian Lupyan",
+      "licenca": "CC0 1.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Entrance_to_Dolmabah%C3%A7e_Palace,_Architectural_Panorama.jpg",
+      "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "descricao": "Entrada do Palácio Dolmabahçe. Imagem em domínio público (CC0).",
+      "atracao_id": "d9-47"
+    }
+  ]
+}
