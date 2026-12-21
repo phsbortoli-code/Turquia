@@ -10,7 +10,7 @@ function prog(list){const m=list.filter(a=>!a.opcional),o=list.filter(a=>a.opcio
 function nav(fn,title){hist.push([fn,title]);go(fn,title)}
 function go(fn,title){T.textContent=title||'Turquia em 10 dias';B.hidden=hist.length<2;fn();scrollTo(0,0)}
 B.onclick=()=>{hist.pop();const[h,t]=hist[hist.length-1];go(h,t)};
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{hist=[];const m={home,fav:()=>lista('Favoritos',D.atracoes.filter(a=>S.fav[a.id])),search,pend,offline}[b.dataset.go];hist.push([m,b.textContent]);go(m,b.textContent);document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x==b))});
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{hist=[];document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x==b));const m={home,fav:()=>lista('Favoritos',D.atracoes.filter(a=>S.fav[a.id])),search,pend,offline}[b.dataset.go];hist.push([m,b.textContent]);go(m,b.textContent);document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x==b))});
 function item(a){return `<button class="item ${a.opcional?'opt':''}" data-a="${a.id}">${S.fav[a.id]?'★ ':''}${esc(a.nome)}<small>${esc(a.cidade)} · ${esc(a.tipo)}${a.opcional?' · opcional':''}${a.pendente?' · a confirmar':''} · ${SL[st(a)]}</small></button>`}
 function bind(){V.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>nav(()=>ficha(D.atracoes.find(a=>a.id==b.dataset.a)),'Atração'));V.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>nav(()=>dia(+b.dataset.d),'Dia '+b.dataset.d))}
 function home(){const p=prog(D.atracoes);V.innerHTML=`<h2>Roteiro principal</h2><div class=sub>${p.main}% concluído</div><div class=bar><i style="width:${p.main}%"></i></div>
